@@ -1,0 +1,17 @@
+{
+  "tests": [
+    {
+      "name": "validation_text_input",
+      "input": {
+        "product_name": "Botella reutilizable",
+        "product_description": "500ml, acero inoxidable, diseño minimalista",
+        "target_audience": "Profesionales urbanos",
+        "tone": "premium",
+        "output_type": ["text", "image"]
+      },
+      "expected": {
+        "status": "success"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "AdGenie - Ecommerce Ad Generator",
+  "description": "Asistente multimodal que genera copy persuasivo e imágenes publicitarias para tiendas online.",
+  "type": "serverless",
+  "category": "Image",
+  "iconUrl": "https://via.placeholder.com/128?text=AdGenie",
+  "config": {
+    "runsOn": "GPU",
+    "containerDiskGb": 50,
+    "presets": [
+      {
+        "name": "T4 GPU",
+        "gpu": "NVIDIA T4",
+        "cpu": 4,
+        "memory": 16,
+        "disk": 75
+      }
+    ]
+  }
+}
